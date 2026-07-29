@@ -1,80 +1,78 @@
 # Cengiz Enes Şekerler
 
-### Software Engineer building web, desktop and interactive applications.
+### Software Engineer · Web, Desktop & Interactive Applications
 
-I design and build reliable software products with a focus on maintainable systems, thoughtful interfaces, and practical user outcomes.
+I build practical, user-focused software across web, desktop and interactive platforms. My work combines product thinking, interface design and hands-on development, with a strong focus on turning complex ideas into usable systems.
 
-## About
+I am currently expanding a portfolio of production-oriented applications, client projects and interactive experiences. The source code of commercial and original projects remains private; selected technical details and visual case studies will be published separately.
 
-My work spans full-stack web platforms, desktop software, real-time interactive experiences, and gameplay systems. I enjoy turning complex requirements into clear, polished applications that balance technical quality with usability.
+## What I Work On
 
-I work across the product lifecycle—from architecture and data modeling to interface development, implementation, and refinement. Commercial and in-progress source code remains private, while selected work is presented through outcome-focused case studies.
+* **Web applications** — full-stack product development, authentication, dashboards, database-backed systems and deployment preparation
+* **Desktop applications** — task-focused interfaces, data workflows and usability improvements for real users
+* **Interactive applications** — game systems, prototypes, camera interactions and real-time experiences
+* **Product engineering** — requirements, architecture, iteration, testing and delivery planning
 
-## Areas of Work
+## Core Technologies
 
-- Full-stack web applications
-- Desktop applications
-- Interactive 2D and 3D experiences
-- Gameplay and application systems
-- Database-backed products
-- User-focused interface development
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,python,ts,js,nextjs,react,postgres,git,github,unity" alt="Core technologies" />
+</p>
 
-## Technologies
-
-| Area | Technologies |
-| --- | --- |
-| Web | TypeScript, JavaScript, Next.js, React, Node.js |
-| Data | PostgreSQL, Prisma |
-| Desktop | Python, PySide6 |
-| Interactive & Game Development | C#, Unity, C++, Unreal Engine, React Three Fiber, GSAP, Zustand |
-| Tools | Git, GitHub |
+**Currently used across projects:** C#, Python, TypeScript, JavaScript, Next.js, React, PostgreSQL, Prisma, Git, GitHub and Unity.
 
 ## Selected Work
 
-### Subscription-based full-stack web platform
+### Subscription-Based AI Web Platform
 
-A production-oriented platform combining account-based access, subscription workflows, administrative tools, and persistent data. Built to support a clear user journey and dependable day-to-day operation.
+A full-stack web product designed around user accounts, subscription tiers, usage limits, AI-powered content, database-backed workflows and administrative operations.
 
-**Technologies:** Next.js, TypeScript, Node.js, PostgreSQL, Prisma
+`Next.js` · `TypeScript` · `PostgreSQL` · `Prisma`
 
-> Source code is private due to commercial or project confidentiality.
+> Commercial project — source code is private.
 
-### Workflow-focused desktop application
+### Desktop Data & Workflow Application
 
-A desktop product designed around structured workflows and accessible interaction. The application turns multi-step processes into a focused, responsive experience for everyday users.
+A desktop application developed for a real client, with an emphasis on clear workflows, small-screen usability, data handling and maintainable business logic.
 
-**Technologies:** Python, PySide6
+`Python` · `PySide6` · `PostgreSQL`
 
-> Source code is private due to commercial or project confidentiality.
+> Client project — source code is private.
 
-### Real-time interactive portfolio experience
+### Interactive Portfolio Experience
 
-An immersive web experience that combines real-time 3D presentation with responsive navigation, motion, and state-driven interactions while keeping performance and usability central.
+A premium portfolio experience built around a navigable 3D city, route-based camera movement, interactive hotspots and persistent application state.
 
-**Technologies:** Next.js, React Three Fiber, GSAP, Zustand
+`Next.js` · `React Three Fiber` · `GSAP` · `Zustand`
 
-> Source code is private due to commercial or project confidentiality.
+> Original project — source code is private.
 
-### Gameplay and interactive system prototypes
+### Game & Real-Time Prototypes
 
-A collection of reusable prototypes exploring responsive controls, camera behavior, progression, interface flows, and modular application and gameplay architecture.
+Gameplay and systems prototypes exploring player movement, combat, upgrades, progression, UI flows and real-time interaction.
 
-**Technologies:** C#, Unity, C++, Unreal Engine
+`Unity` · `C#`
 
-> Source code is private due to commercial or project confidentiality.
+> Selected visuals and technical breakdowns will be shared without exposing proprietary source code.
 
 ## Current Focus
 
-- Building production-ready web and desktop applications
-- Designing maintainable systems for data-backed products
-- Creating polished, performant interactive experiences
-- Documenting selected work through concise, outcome-focused case studies
+* Completing and shipping production-ready client applications
+* Building stronger end-to-end software architecture skills
+* Developing polished case studies for private projects
+* Expanding into software and game development roles
 
-## Portfolio
+## Working Principles
 
-Project case studies and selected visual work are available at [sugarsportfolio.com](https://sugarsportfolio.com).
+```text
+Build for real users.
+Keep the system understandable.
+Protect private and commercial work.
+Finish, test and ship.
+```
 
-## Contact
+---
 
-- GitHub: [github.com/NSCodee](https://github.com/NSCodee)
-- Email: [ben.enes.15@outlook.com](mailto:ben.enes.15@outlook.com)
+<p align="center">
+  <sub>Private code. Public results, decisions and engineering lessons.</sub>
+</p>
