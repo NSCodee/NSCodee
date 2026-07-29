@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./github-banner.png" alt="Cengiz Enes Şekerler GitHub Banner" width="100%" />
+</p>
+
 # Cengiz Enes Şekerler
 
 ### Software Engineer · Web, Desktop & Interactive Applications
