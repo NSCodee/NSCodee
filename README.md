@@ -33,7 +33,9 @@ A full-stack web product designed around user accounts, subscription tiers, usag
 
 `Next.js` · `TypeScript` · `PostgreSQL` · `Prisma`
 
-> Commercial project — source code is private.
+[View public case study](https://github.com/NSCodee/ai-subscription-platform-showcase)
+
+> Commercial project — production source code is private.
 
 ### Desktop Data & Workflow Application
 
