@@ -49,7 +49,9 @@ A premium portfolio experience built around a navigable 3D city, route-based cam
 
 `Next.js` · `React Three Fiber` · `GSAP` · `Zustand`
 
-> Original project — source code is private.
+[View public case study](https://github.com/NSCodee/sugars-portfolio-showcase)
+
+> Original project — production source code is private.
 
 ### Game & Real-Time Prototypes
 
