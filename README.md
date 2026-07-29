@@ -43,7 +43,9 @@ A desktop application developed for a real client, with an emphasis on clear wor
 
 `Python` · `PySide6` · `PostgreSQL`
 
-> Client project — source code is private.
+[View public case study](https://github.com/NSCodee/desktop-client-application-showcase)
+
+> Client project — production source code is private.
 
 ### Interactive Portfolio Experience
 
